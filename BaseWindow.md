@@ -147,3 +147,60 @@ Fits the window's size to the element's size. Element must be found in the curre
 If `element` is omitted, it will default to what was set in the `config` object.  
 **Arguments:**  
 * `element` [Optional] -  either a query selector string, or DOM element.
+
+## addDraggableElements(`elements`)
+Adds the elements in `elements` to the list of elements which can drag the window.  
+Example usage: Title bar.  
+**Arguments:**  
+* `elements` - a query selector or array of elements
+
+## addDefaultDraggableElements()
+Same behavior as:  
+`addDraggableElements('.ui-draggable')`
+
+## moveTo(left, top, callback, errorCallback)
+Moves window and it's group to `new Position(left, top)`.  
+Calls `callback` when finished moving.  
+Calls `errorCallback` if there was an error moving the window.
+
+## close(...)
+Is a wrapper around the OpenFin function.
+
+## minimize(...)
+Is a wrapper around the OpenFin function.
+
+## maximize(...)
+Is a wrapper around the OpenFin function.
+
+## show(...)
+Is a wrapper around the OpenFin function.
+
+## showAt(...)
+Is a wrapper around the OpenFin function.
+
+## restore(...)
+Is a wrapper around the OpenFin function.
+
+## resizeTo(...)
+Is a wrapper around the OpenFin function.
+
+## setBounds(...)
+Is a wrapper around the OpenFin function.
+
+## hide(...)
+Is a wrapper around the OpenFin function.
+
+## bringToFront(...)
+Will bring this window, and it's children, to the front.  
+Is a wrapper around the OpenFin function.
+
+## updateOptions(...)
+Is a wrapper around the OpenFin function.
+
+## setParent(`parent`)
+Sets the parent of this window to `parent`.  
+This function will automatically remove this window from it's previous parent's child list.
+
+## addChild(`child`)
+Adds the `child` window to this window's child list.  
+It executes the following code: `child.setParent(this)`
