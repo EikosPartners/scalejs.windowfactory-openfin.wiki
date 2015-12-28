@@ -117,3 +117,33 @@ Returns whether window is maximimized (true) or not (false).
 ## isClosed()
 Returns whether window has been closed (true) or is still open (false).  
 **Returns:** bool
+
+## onReady(`callback`)
+Calls `callback` when window is setup (events and such) and DOM is ready.
+
+## onDOMReady(`callback`)
+Calls `callback` when window's DOM is ready.
+
+## getTitle()
+**Returns:** window's taskbar title.
+
+## setTitle(title)
+Sets the window's taskbar title.
+
+## getZoom()
+**Returns:** `Number` representing % zoom (where 1.0 is 100%).
+
+## setZoom(`zoom`)
+Sets the current window's zoom level.
+
+## zoomIn()
+Simulates zooming in with the mouse wheel.
+
+## zoomOut()
+Simulates zooming out with the mouse wheel.
+
+## fitToElement([`element`])
+Fits the window's size to the element's size. Element must be found in the current window.  
+If `element` is omitted, it will default to what was set in the `config` object.  
+**Arguments:**  
+* `element` [Optional] -  either a query selector string, or DOM element.
