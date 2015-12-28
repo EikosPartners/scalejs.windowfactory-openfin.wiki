@@ -1,0 +1,119 @@
+# BaseWindow
+The base window wrapper around OpenFin's window API.  
+A prototype of the type `Window` (a wrapper of OpenFin's window objects).
+
+## new BaseWindow(`config` or `OpenFin.Window`)
+Takes an object `config` and creates a new OpenFin window, or takes a currently existing OpenFin window and returns a wrapper.  
+**Returns:** Instance of BaseWindow
+
+
+## toBase()
+Used internally to resolve any extended prototype of BaseWindow down to a BaseWindow instance.  
+**Returns:** Self
+
+## getContentWindow()
+**Returns:** content window of the BaseWindow's DOM.
+
+## getDocument()
+**Returns:** window.document of the BaseWindow's DOM.
+
+## getBody()
+**Returns:** window.document.body of the BaseWindow's DOM.
+
+## getParent()
+**Returns:** parent window of the current BaseWindow instance.
+
+## getChildren()
+**Returns:** an array of the current window's children.
+
+## isChildOf(`otherWindow`)
+Checks whether or not the current window is a child of `otherWindow`.  
+**Arguments**  
+* `otherWindow` - An instance of the type `Window`, e.g. BaseWindow.  
+**Returns:** bool
+
+## getPosition()
+**Returns:** current Position (Vector) instance of the window's position.
+
+## getVector()
+Alias of `BaseWindow.getPosition()`.
+
+## getWidth()
+**Returns:** width of the window.
+
+## getHeight()
+**Returns:** height of the window.
+
+## getSize()
+**Returns:** current Size (Vector) instance of the window's size.
+
+## getCollisionMeshWindows()
+**Returns:** array of `Window` instances that add to this window's CollisionMesh.
+
+## getCollisionMesh()
+**Returns:** current `CollisionMesh` of this window.
+
+## getBounds()
+**Returns:** current `BoundingBox` of ONLY this window.
+
+## getBoundingBox()
+**Returns:** current `BoundingBox` of all `Window` instances in this window's `CollisionMesh`.
+
+## getMonitor()
+**Returns:** current `Monitor` this window is on, else `undefined`.
+
+## addEventListener(`eventName`, `eventListener`)
+Registers an event listener on this instance.  
+Events include:  
+* closed
+* hidden
+* shown
+* minimized
+* restored
+* maximized
+* focused
+* resized
+* moved
+* blurred
+* ready
+* zoom
+* childremove
+* childadd
+* parentset
+
+## removeEventListener(`eventName`, `eventListener`)
+Removes the event listener from the event.
+
+## clearEvent(`eventName`)
+Removes ALL event listeners listening on the event.
+
+## triggerEvent(`eventName` [, `arg0` [, `arg1` [...]]])
+Calls all event listeners on `eventName` and passes the arguments to them.
+
+## isReady()
+Returns whether window is setup and DOM is ready.  
+**Returns:** bool
+
+## isVisible()
+Returns whether window is visible (true) or hidden (false).  
+**Returns:** bool
+
+## isHidden()
+Returns whether window is hidden (true) or visible (false).  
+**Returns:** bool
+
+## isMinimized()
+Returns whether window is minimized (true) or not (false).  
+**Returns:** bool
+
+## isRestored()
+Returns whether window is restored (true) [aka not minimized, maximized, or hidden] or not (false).  
+**Returns:** bool
+
+## isMaximized()
+Returns whether window is maximimized (true) or not (false).  
+**Returns:** bool
+
+## isClosed()
+Returns whether window has been closed (true) or is still open (false).  
+**Returns:** bool
