@@ -18,12 +18,12 @@ Returns the current Vector instance to pipe more functions.
 
 ### Vector.getBoundingBox()
 Returns a BoundingBox instance version of this Vector similar to:  
-new BoundingBox(Vector.left, Vector.top, Vector.left, Vector.top)
+new BoundingBox(Vector.left, Vector.top, Vector.left, Vector.top)  
 **Returns:** [[BoundingBox|Geometry#boundingbox]] instance
 
 ### Vector.getCollisionMesh()
 Returns a CollisionMesh instance version of this Vector similar to:  
-new CollisionMesh(Vector.getBoundingBox())
+new CollisionMesh(Vector.getBoundingBox())  
 **Returns:** [[CollisionMesh|Geometry#collisionmesh]] instance
 
 ### Vector.set(`Vector`)
@@ -46,7 +46,7 @@ Subtracts the `Vector` instance's left and top to the current Vector instance's.
 
 ### Vector.moveTo([`left`], [`top`])
 Returns the current Vector instance to pipe more functions.  
-Sets the current Vector instance's left and top.
+Sets the current Vector instance's left and top.  
 **Returns:** [[Vector|Geometry#vector]] instance
 
 ## BoundingBox
