@@ -12,6 +12,7 @@ Prototypes
   * [[Vector/Position/Size|Geometry#vector]]
   * [[BoundingBox|Geometry#boundingbox]]
   * [[CollisionMesh|Geometry#collisionmesh]]
+* [[Monitor]]
 * [[BaseWindow]]
 * [[DockWindow]]
 
