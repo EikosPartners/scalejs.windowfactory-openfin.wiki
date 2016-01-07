@@ -16,4 +16,5 @@ Prototypes
 * [[DockWindow]]
 
 Learning
+* [[How To Install]]
 * TODO
