@@ -8,14 +8,14 @@ It contains the following properties:
 
 ## new BoundingBox(`BoundingBox` or `left, top, right, bottom`)
 Used to create a new [[BoundingBox]] instance (or a copy of another [[BoundingBox]]).  
-**Returns:** [[BoundingBox]] instance
+**Returns:** [[BoundingBox]]
 
 ## BoundingBox(`BoundingBox` or `left, top, right, bottom`)
 Alias of `new BoundingBox()`.
 
 ## clone()
 Returns a clone of the current instance.  
-**Returns:** [[BoundingBox]] instance
+**Returns:** [[BoundingBox]]
 
 ## getWidth()
 Returns the width of the bounding box.  
