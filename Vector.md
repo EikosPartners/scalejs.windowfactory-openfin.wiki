@@ -1,5 +1,8 @@
 # Vector
-Sometimes aliased as Position and Size.
+Sometimes aliased as Position and Size.  
+It contains the following properties:
+* `left`
+* `top`
 
 ## new Vector(`Vector` or `left, top`)
 Used to create a new Vector instance (or a copy of another Vector).  
