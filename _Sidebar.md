@@ -9,7 +9,7 @@ API
 
 Prototypes
 * [[Geometry]]
-  * [[Vector/Position/Size|Geometry#vector]]
+  * [[Vector/Position/Size|Vector]]
   * [[BoundingBox|Geometry#boundingbox]]
   * [[CollisionMesh|Geometry#collisionmesh]]
 * [[Monitor]]
