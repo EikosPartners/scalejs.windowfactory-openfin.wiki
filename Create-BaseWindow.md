@@ -1,4 +1,4 @@
-In this example, we create a popup window, and then 
+In this example, we create a popup window. This popup window is not dockable, and can't be resized. It also is not shown until we add our logic to it.
 
 ```javascript
 define([
