@@ -24,19 +24,19 @@ Same as OpenFin monitor's monitorRect.
 Same as OpenFin monitor's availableRect.
 
 ## getPosition()
-Returns a [[Position|Geometry#vector]] instance of `this.monitorRect`.  
-**Returns:** [[Position|Geometry#vector]] instance
+Returns a [[Position|Vector]] instance of `this.monitorRect`.  
+**Returns:** [[Position|Vector]] instance
 
 ## getBounds()
-Returns a [[BoundingBox|Geometry#boundingbox]] instance of `this.monitorRect`.  
-**Returns:** [[BoundingBox|Geometry#boundingbox]] instance
+Returns a [[BoundingBox]] instance of `this.monitorRect`.  
+**Returns:** [[BoundingBox]] instance
 
 ## getBoundingBox()
 Alias of `this.getBoundingBox`.
 
 ## getCollisionMesh()
-Returns a [[CollisionMesh|Geometry#collisionmesh]] instance of `this.getBoundingBox()`.  
-**Returns:** [[CollisionMesh|Geometry#collisionmesh]] instance
+Returns a [[CollisionMesh]] instance of `this.getBoundingBox()`.  
+**Returns:** [[CollisionMesh]] instance
 
 ## isContains(`other`)
 Checks to see if `other` is encapsulated by `this.getBoundingBox()`.  
