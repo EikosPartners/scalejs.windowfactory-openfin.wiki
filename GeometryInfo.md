@@ -4,10 +4,3 @@ Currently the following prototypes exist:
 * [[Vector/Position/Size|Vector]]
 * [[BoundingBox]]
 * [[CollisionMesh]]
-
-## BoundingBox
-Contains an axis-aligned bounding box, used for windows and monitors.
-
-### new BoundingBox(`BoundingBox` or `left, top, right, bottom`)
-
-## CollisionMesh
