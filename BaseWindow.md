@@ -6,6 +6,8 @@ A prototype of the type `Window` (a wrapper of OpenFin's window objects).
 Takes an object `config` and creates a new OpenFin window, or takes a currently existing OpenFin window and returns a wrapper.  
 **Returns:** Instance of BaseWindow
 
+## BaseWindow(`config` or `OpenFin.Window`)
+Alias of `new BaseWindow()`.
 
 ## toBase()
 Used internally to resolve any extended prototype of BaseWindow down to a BaseWindow instance.  
