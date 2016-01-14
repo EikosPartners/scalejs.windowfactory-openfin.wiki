@@ -8,7 +8,7 @@ API
 * [[eventSystem]]
 
 Prototypes
-* [[Geometry]]
+* [[Geometry|GeometryInfo]]
   * [[Vector/Position/Size|Vector]]
   * [[BoundingBox|Geometry#boundingbox]]
   * [[CollisionMesh|Geometry#collisionmesh]]
