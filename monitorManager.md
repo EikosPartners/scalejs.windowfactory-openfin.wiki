@@ -14,7 +14,7 @@ Returns the current primary monitor of the computer.
 **Returns:** [[Monitor]] instance
 
 ## determineMonitor(`position` or `left, top`)
-If `left` and `top` are passed, they will be converted internally to `position`, which is a [[Position|Geometry#vector]] instance.  
+If `left` and `top` are passed, they will be converted internally to `position`, which is a [[Position|Vector]] instance.  
 Returns the monitor which contains the `position`.  
 **Returns:** [[Monitor]] instance or `undefined`
 
