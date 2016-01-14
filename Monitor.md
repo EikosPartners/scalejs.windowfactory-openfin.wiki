@@ -20,36 +20,36 @@ Alias of `new Monitor()`.
 
 ## getPosition()
 Returns a [[Position|Vector]] instance of `this.monitorRect`.  
-**Returns:** [[Position|Vector]] instance
+**Returns:** [[Position|Vector]]
 
 ## getBounds()
 Returns a [[BoundingBox]] instance of `this.monitorRect`.  
-**Returns:** [[BoundingBox]] instance
+**Returns:** [[BoundingBox]]
 
 ## getBoundingBox()
 Alias of `this.getBoundingBox`.
 
 ## getCollisionMesh()
 Returns a [[CollisionMesh]] instance of `this.getBoundingBox()`.  
-**Returns:** [[CollisionMesh]] instance
+**Returns:** [[CollisionMesh]]
 
 ## isContains(`other`)
 Checks to see if `other` is encapsulated by `this.getBoundingBox()`.  
-**Returns:** bool
+**Returns:** `bool`
 
 ## isTouching(`other`)
 Checks to see if the edges of `other` are touching the monitor's edges.  
-**Returns:** bool
+**Returns:** `bool`
 
 ## someTouching(`others`)
 **Note:** `others` can be an array, or a single instance  
 Checks to see if one of the edges of `others` are touching the monitor's edges.  
-**Returns:** bool
+**Returns:** `bool`
 
 ## isColliding(`other`)
 Checks to see if part of `other` collides with the monitor.  
-**Returns:** bool
+**Returns:** `bool`
 
 ## someColliding(`other`)
 Checks to see if part of at least one of `others` collides with the monitor.  
-**Returns:** bool
+**Returns:** `bool`
