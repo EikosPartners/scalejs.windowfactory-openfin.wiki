@@ -7,8 +7,7 @@ define([
     sandbox
 ) {
     "use strict";
-    var BaseWindow = sandbox.windowfactory.BaseWindow,
-        windowManager = sandbox.windowfactory.windowManager;
+    var BaseWindow = sandbox.windowfactory.BaseWindow;
 
     // Create our main window:
     var popupWindow = new BaseWindow({
