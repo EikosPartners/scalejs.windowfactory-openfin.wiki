@@ -15,7 +15,7 @@ It contains the following properties:
 Used to create a new [[Monitor]] instance (or a copy of another [[Monitor]]).  
 **Returns:** [[Monitor]]
 
-## new Monitor(`Monitor` or `monitorObj`)
+## Monitor(`Monitor` or `monitorObj`)
 Alias of `new Monitor()`.
 
 ## getPosition()
