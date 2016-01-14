@@ -10,8 +10,8 @@ API
 Prototypes
 * [[Geometry|GeometryInfo]]
   * [[Vector/Position/Size|Vector]]
-  * [[BoundingBox|Geometry#boundingbox]]
-  * [[CollisionMesh|Geometry#collisionmesh]]
+  * [[BoundingBox]]
+  * [[CollisionMesh]]
 * [[Monitor]]
 * [[BaseWindow]]
 * [[DockWindow]]
