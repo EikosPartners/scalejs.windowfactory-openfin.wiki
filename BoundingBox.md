@@ -83,7 +83,7 @@ Checks to see if one of the edges of `others` are touching this box's edges.
 Checks to see if part of `other` collides with the bounding box.  
 **Returns:** `bool`
 
-## someColliding(`other`)
+## someColliding(`others`)
 Checks to see if part of at least one of `others` collides with the bounding box.  
 **Returns:** `bool`
 
