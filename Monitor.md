@@ -1,27 +1,22 @@
 # Monitor
 The base monitor wrapper around OpenFin's monitor API.
-A prototype of the type Monitor (a wrapper of OpenFin's monitor objects).
+A prototype of the type Monitor (a wrapper of OpenFin's monitor objects).  
+It contains the following properties:
+* `deviceId` - Same as OpenFin monitor's deviceId.
+* `name` - Same as OpenFin monitor's name.
+* `deviceScaleFactor` - Same as OpenFin monitor's deviceScaleFactor.
+* `deviceScaleInvFactor` - Same as `1 / this.deviceScaleFactory`.
+* `displayDeviceActive` - Same as OpenFin monitor's displayDeviceActive.
+* `monitorRect` - Same as OpenFin monitor's monitorRect.
+* `availableRect` - Same as OpenFin monitor's availableRect.
 
-## deviceId
-Same as OpenFin monitor's deviceId.
+## new Monitor(`Monitor` or `monitorObj`)
+**Note:** `monitorObj` must be in OpenFin's monitor object format.  
+Used to create a new [[Monitor]] instance (or a copy of another [[Monitor]]).  
+**Returns:** [[Monitor]]
 
-## name
-Same as OpenFin monitor's name.
-
-## deviceScaleFactor
-Same as OpenFin monitor's deviceScaleFactor.
-
-## deviceScaleInvFactor
-Same as `1 / this.deviceScaleFactory`.
-
-## displayDeviceActive
-Same as OpenFin monitor's displayDeviceActive.
-
-## monitorRect
-Same as OpenFin monitor's monitorRect.
-
-## availableRect
-Same as OpenFin monitor's availableRect.
+## new Monitor(`Monitor` or `monitorObj`)
+Alias of `new Monitor()`.
 
 ## getPosition()
 Returns a [[Position|Vector]] instance of `this.monitorRect`.  
