@@ -32,7 +32,7 @@ Used internally to resolve any extended prototype of BaseWindow down to a BaseWi
 Checks whether or not the current window is a child of `otherWindow`.  
 **Arguments**  
 * `otherWindow` - An instance of the type `Window`, e.g. BaseWindow.  
-**Returns:** bool
+**Returns:** `bool`
 
 ## getPosition()
 **Returns:** current Position (Vector) instance of the window's position.
@@ -94,31 +94,31 @@ Calls all event listeners on `eventName` and passes the arguments to them.
 
 ## isReady()
 Returns whether window is setup and DOM is ready.  
-**Returns:** bool
+**Returns:** `bool`
 
 ## isVisible()
 Returns whether window is visible (true) or hidden (false).  
-**Returns:** bool
+**Returns:** `bool`
 
 ## isHidden()
 Returns whether window is hidden (true) or visible (false).  
-**Returns:** bool
+**Returns:** `bool`
 
 ## isMinimized()
 Returns whether window is minimized (true) or not (false).  
-**Returns:** bool
+**Returns:** `bool`
 
 ## isRestored()
 Returns whether window is restored (true) [aka not minimized, maximized, or hidden] or not (false).  
-**Returns:** bool
+**Returns:** `bool`
 
 ## isMaximized()
 Returns whether window is maximimized (true) or not (false).  
-**Returns:** bool
+**Returns:** `bool`
 
 ## isClosed()
 Returns whether window has been closed (true) or is still open (false).  
-**Returns:** bool
+**Returns:** `bool`
 
 ## onReady(`callback`)
 Calls `callback` when window is setup (events and such) and DOM is ready.
