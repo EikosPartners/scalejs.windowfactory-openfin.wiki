@@ -69,8 +69,8 @@ Checks to see if part of at least one of `others` collides with the collision me
 **Returns:** `bool`
 
 ## getColliding(`other`)
-**Note:** `other` must be an object who has the `getCollisionMesh` method, can be passed to `CollisionMesh()`.
-Resolves `other` into a [[CollisionMesh]] with `boxes`.
+**Note:** `other` must be an object who has the `getCollisionMesh` method, can be passed to `CollisionMesh()`.  
+Resolves `other` into a [[CollisionMesh]] with `boxes`.  
 Returns the first one of `boxes` collides with this collision mesh.  
 Returns `undefined` if nothing collides.  
 **Returns:** One of `boxes` or `undefined`
