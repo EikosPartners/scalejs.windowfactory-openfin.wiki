@@ -52,3 +52,7 @@ Finds and returns the window with the config `name`.
 ## getUniqueWindowName()
 Generates a unique window name that can be passed to the [[BaseWindow]] `config.name`.  
 **Returns:** String
+
+## getVisibleWindows()
+Returns all windows currently visible on any monitor.
+**Returns:** `Array` of `Window` instances, e.g. [[BaseWindow]].
