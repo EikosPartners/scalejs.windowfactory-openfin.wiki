@@ -1,6 +1,12 @@
 # DockWindow
-Same as `BaseWindow`, but adds the ability for this window, and other `DockWindow` instances to dock to one another.  
+Same as [[BaseWindow]], but adds the ability for this window, and other `DockWindow` instances to dock to one another.  
 Docking windows changes their drag behavior. When windows are docked, they act as one large window when being dragged and snapped to others.
+
+## addEventListener(`eventName`, `eventListener`)
+Registers a callback `eventListener` on the event `eventName` on this manager.  
+Same as [[BaseWindow]]'s, with the addition of the following events:
+* dock
+* undock
 
 ## dock(`other`)
 Adds `other` and its docked group to this window's docked group.
