@@ -196,6 +196,12 @@ Is a wrapper around the OpenFin function.
 Will bring this window, and it's children, to the front.  
 Is a wrapper around the OpenFin function.
 
+## focus(...)
+Is a wrapper around the OpenFin function.
+
+## animate(...)
+Is a wrapper around the OpenFin function.
+
 ## updateOptions(...)
 Is a wrapper around the OpenFin function.
 
