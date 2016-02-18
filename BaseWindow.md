@@ -87,7 +87,7 @@ Events include:
 Alias of `addEventListener()`.
 
 ## once(`eventName`, `eventListener`)
-Registers an event listener on this instance, and executes it ONLY once. Automatically removes listener after first trigger.
+Registers an event listener on this instance, and executes it ONLY once. Automatically removes listener after first trigger.  
 **Note:** Uses `on()` and `off()` internally. Sets up its own wrapper listener function around `eventListener`. Currently impossible to remove `eventListener` before it is fired the first time.
 
 ## removeEventListener(`eventName`, `eventListener`)
