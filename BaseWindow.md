@@ -126,6 +126,12 @@ Calls `callback` when window is setup (events and such) and DOM is ready.
 ## onDOMReady(`callback`)
 Calls `callback` when window's DOM is ready.
 
+## getGUID()
+**Returns:** `String` representing the unique identifier for the window.
+
+## getUUID()
+Alias of `getGUID()`.
+
 ## getTitle()
 **Returns:** window's taskbar title.
 
@@ -169,7 +175,9 @@ Calls `errorCallback` if there was an error moving the window.
 Is a wrapper around the OpenFin function.
 
 ## minimize(...)
-Is a wrapper around the OpenFin function.
+Is a wrapper around the OpenFin function.  
+**Note:** If `config.showTaskbarIcon` is `false`, and `config.hideOnClose` is `true` the call is equivalent to `.hide()`.  
+**Note:** If `config.showTaskbarIcon` is `false`, and `config.hideOnClose` is `false` the call is equivalent to `.close()`.
 
 ## maximize(...)
 Is a wrapper around the OpenFin function.
