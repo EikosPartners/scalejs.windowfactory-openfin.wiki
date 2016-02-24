@@ -114,6 +114,18 @@ Returns whether window is visible (true) or hidden (false).
 Returns whether window is hidden (true) or visible (false).  
 **Returns:** `bool`
 
+## isFocused()
+Returns whether window has focus (true) or blurred (false).  
+**Returns:** `bool`
+
+## isChildFocused()
+Returns whether a child of the window has focus (true) or blurred (false).  
+**Returns:** `bool`
+
+## isBlurred()
+Returns whether a child of the window is blurred (true) or has focus (false).  
+**Returns:** `bool`
+
 ## isMinimized()
 Returns whether window is minimized (true) or not (false).  
 **Returns:** `bool`
@@ -183,6 +195,10 @@ Calls `errorCallback` if there was an error moving the window.
 
 ## close(...)
 Is a wrapper around the OpenFin function.
+**Note:** If `config.hideOnClose` is `true`, the call is equivalent to `.hide()`.
+
+## _close(...)
+Is a wrapper around the OpenFin function `.close()`. Ignores `config.hideOnClose`.
 
 ## minimize(...)
 Is a wrapper around the OpenFin function.  
