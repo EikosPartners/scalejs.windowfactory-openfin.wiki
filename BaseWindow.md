@@ -166,7 +166,7 @@ Sets the window's taskbar title.
 ## setZoom(`zoom`)
 Sets the current window's zoom level.
 
-## resetZoom(`zoom`)
+## resetZoom()
 Resets the current window's zoom level to 100%.
 
 ## zoomIn()
